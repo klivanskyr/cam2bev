@@ -1,0 +1,9 @@
+services:
+  cam2bev:
+    build: .
+    container_name: cam2bev
+    volumes:
+      - .:/workspace
+    privileged: true
+    devices:
+      - "/dev/bus/usb:/dev/bus/usb"
